@@ -3,7 +3,7 @@ function Header() {
     <header className="w-full border-b border-white/10" id="head">
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-6">
 
-        <a href="#home" className="text-2xl font-bold text-white">
+        <a href="#home" className="text-xl font-bold text-white">
           ARUN JOSHVA<span className="text-purple-400">.</span>
         </a>
 
