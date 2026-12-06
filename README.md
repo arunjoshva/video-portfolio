@@ -1,75 +1,39 @@
-# React + TypeScript + Vite
+# Video Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive video portfolio website built using React, TypeScript, Vite, and Tailwind CSS. The website features a clean, cinematic dark theme with purple accents and a mobile-friendly layout.
 
-Currently, two official plugins are available:
+**Live Website:** https://react-video-portfolio.netlify.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Website Features
 
-## React Compiler
+- Responsive design for desktop, tablet, and mobile devices.
+- Modern dark-themed user interface.
+- Hero section with navigation links.
+- Featured video project section.
+- Project gallery with video playback.
+- Skills and tools showcase.
+- Contact section with email integration.
+- Floating WhatsApp contact button.
+- Custom AJ favicon.
+- Smooth scrolling navigation.
+- Responsive footer.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+| Technology | Purpose |
+|---|---|
+| React | Frontend UI development |
+| TypeScript | Type-safe JavaScript development |
+| Vite | Development server and build tool |
+| Tailwind CSS v4 | Styling and responsive layouts |
+| HTML5 | Website structure and video playback |
+| SVG | Custom favicon and icons |
+| Cloudinary | Video hosting and delivery |
+| GitHub | Source code management |
+| Netlify | Website hosting and deployment |
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Deployment
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+The website is deployed on Netlify and connected to GitHub for source code management and automatic deployments.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
-
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
+Video assets are hosted on Cloudinary to keep large media files separate from the GitHub repository.
