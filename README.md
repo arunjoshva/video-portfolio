@@ -2,7 +2,7 @@
 
 A modern, responsive video portfolio website built using React, TypeScript, Vite, and Tailwind CSS. The website features a clean, cinematic dark theme with purple accents and a mobile-friendly layout.
 
-**Live Website:** https://react-video-portfolio.netlify.app/
+**Live Website:** https://arunjoshva-video-portfolio.netlify.app/
 
 ## Website Features
 
