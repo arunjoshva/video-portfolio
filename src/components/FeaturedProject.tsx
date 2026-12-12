@@ -32,7 +32,7 @@ function FeaturedProject() {
           preload="metadata"
         >
           <source
-            src="https://res.cloudinary.com/glxednfo/video/upload/v1796561487/Instagram_Reels.mp4"
+            src="https://res.cloudinary.com/glxednfo/video/upload/v1797084589/Talking_Head_2.mp4"
             type="video/mp4"
           />
 
@@ -43,17 +43,17 @@ function FeaturedProject() {
         <div className="p-6">
 
           <h3 className="text-xl font-semibold text-white">
-            My First Reels Project
+            Professional Talking-Head Video Editing
           </h3>
 
           <p className="mt-2 text-sm text-gray-400">
-            Short-form Video Editing | Visual Storytelling
+            Talking-Head Editing | Motion Graphics | Visual Storytelling
           </p>
 
-          <p className="mt-4 max-w-3xl leading-7 text-gray-400">
-            A creative video editing project focused on
-            storytelling, visual presentation, smooth
-            transitions and audio synchronization.
+          <p className="mt-4 max-w-full leading-7 text-gray-400">
+            Transformed raw talking-head footage into an engaging, professionally edited video using dynamic cuts, 
+            animated subtitles, creative motion graphics, visual effects, smooth transitions and synchronized sound design. 
+            Focused on enhancing viewer engagement through compelling visual storytelling and polished presentation.
           </p>
 
         </div>

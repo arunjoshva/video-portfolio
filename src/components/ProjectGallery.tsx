@@ -2,8 +2,15 @@
 const projects = [
   {
     id: 1,
-    title: "Video Shooting Tips",
-    category: "Instagram Reel · Video Creation Tips",
+    title: "Professional Talking-Head Video Editing",
+    category: "Vertical Video · Motion Graphics · Visual Storytelling",
+    videoUrl: "https://res.cloudinary.com/glxednfo/video/upload/v1797084589/Talking_Head_2.mp4",
+  },
+
+  {
+    id: 2,
+    title: "Creative Video Editing",
+    category: "Vertical Video · Video Creation Tips",
     videoUrl: "https://res.cloudinary.com/glxednfo/video/upload/v1796561487/Instagram_Reels.mp4",
   }  
 ]
